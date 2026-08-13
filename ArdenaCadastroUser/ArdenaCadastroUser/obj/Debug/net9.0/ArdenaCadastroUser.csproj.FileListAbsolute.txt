@@ -1,0 +1,14 @@
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\bin\Debug\net9.0\ArdenaCadastroUser.exe
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\bin\Debug\net9.0\ArdenaCadastroUser.deps.json
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\bin\Debug\net9.0\ArdenaCadastroUser.runtimeconfig.json
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\bin\Debug\net9.0\ArdenaCadastroUser.dll
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\bin\Debug\net9.0\ArdenaCadastroUser.pdb
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.AssemblyInfo.cs
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.dll
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\refint\ArdenaCadastroUser.dll
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.pdb
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ArdenaCadastroUser.genruntimeconfig.cache
+C:\Users\aluno\Desktop\ArdenaCadastroUser\ArdenaCadastroUser\obj\Debug\net9.0\ref\ArdenaCadastroUser.dll
